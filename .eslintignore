@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+yarn.lock
+package-lock.json
+
+# Build outputs
+build/
+dist/
+*.log
+
+# Native builds
+android/build/
+android/app/build/
+ios/build/
+ios/Pods/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Generated files
+*.generated.*
+**/generated/
+
+# Config files
+*.config.js
+babel.config.js
+metro.config.js
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
