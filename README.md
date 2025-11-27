@@ -13,7 +13,7 @@
 ### Video Demonstration
 
 <!-- Option 1: Upload demo.mov to GitHub by dragging into an issue/PR, then use the asset URL -->
-https://raw.githubusercontent.com/ersandip94/react-native-video-toolkit/demo.mov
+https://github.com/ersandip94/react-native-video-toolkit/blob/main/demo.mov
 
 <!-- Option 2: After committing demo.mov to the repo, use raw GitHub URL -->
 <!-- Replace USERNAME, REPO-NAME, and BRANCH with your actual values -->
